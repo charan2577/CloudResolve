@@ -13,6 +13,52 @@
 ![ESLint](https://img.shields.io/badge/ESLint-Passing-4B32C3)
 ![Security](https://img.shields.io/badge/npm%20Audit-0%20Vulnerabilities-brightgreen)
 
+---
+
+## Live Deployment
+
+CloudResolve is deployed on Render and connected to MongoDB Atlas.
+
+| Resource | URL |
+|---|---|
+| Live Application | [Launch CloudResolve](https://cloudresolve-7cc5.onrender.com) |
+| Backend API | [Backend Service](https://cloudresolve-backend.onrender.com) |
+| API Health Check | [Check Server Status](https://cloudresolve-backend.onrender.com/api/health) |
+| Source Code | [GitHub Repository](https://github.com/charan2577/CloudResolve) |
+
+### Deployment Architecture
+
+- **Frontend:** React + Vite, hosted on Render Static Site.
+- **Backend:** Node.js + Express, hosted on Render Web Service.
+- **Database:** MongoDB Atlas.
+- **Authentication:** JWT-based authentication.
+- **Communication:** HTTPS REST API.
+
+### Try the Application
+
+1. Open the live application.
+2. Create a new account.
+3. Sign in to your workspace.
+4. Create, manage, and resolve cloud incidents.
+5. Explore dashboard analytics and incident history.
+
+### Live Deployment Verification
+
+- User registration and authentication: Passed
+- Incident creation: Passed
+- Incident status updates: Passed
+- Incident resolution: Passed
+- Incident deletion: Passed
+- Dashboard analytics: Passed
+- Database persistence: Passed
+- Incognito browser access: Passed
+
+> **Note:** The backend uses Render's free hosting tier.
+> After inactivity, the initial request may take 50 seconds
+> or longer while the server starts. If a request times out,
+> wait and retry.
+
+---
 ## 1. Project Overview
 
 CloudResolve is a full-stack cloud incident management application
@@ -1055,8 +1101,8 @@ automatically verified solution.
 
 ## 16. Current Limitations
 
-CloudResolve is a functional assessment project and not a fully
-deployed enterprise incident management platform.
+CloudResolve is a functional, publicly deployed assessment project
+and is not yet an enterprise-grade incident management platform.
 
 Current limitations include:
 
@@ -1070,7 +1116,10 @@ Current limitations include:
 - Large incident datasets would benefit from pagination and
   database-side aggregation.
 - Mobile testing was performed using browser device simulation.
-- No public production application deployment is included.
+- The backend uses Render's free hosting tier, which may introduce
+  cold-start delays of 50 seconds or more after inactivity.
+- The deployment is intended for assessment and demonstration
+  purposes rather than high-availability enterprise workloads.
 
 ## 17. Future Enhancements
 
@@ -1089,7 +1138,8 @@ Potential future improvements include:
 - Pagination and advanced search.
 - Docker containerization.
 - CI/CD automation.
-- Production cloud deployment.
+- Scalable cloud infrastructure with high availability.
+- Dedicated application monitoring and alerting.
 - Secure cookie-based authentication.
 
 ## 18. Assessment Deliverables
@@ -1104,12 +1154,19 @@ Potential future improvements include:
 | Incident CRUD operations | Completed |
 | Dashboard analytics | Completed |
 | Input validation and error handling | Completed |
-| Automated testing | Completed |
+| Automated testing (46 passing tests) | Completed |
 | Responsive design | Completed |
 | Production build verification | Completed |
 | Environment configuration templates | Completed |
 | Application screenshots | Completed |
 | AI development experience documentation | Completed |
+| Public GitHub repository | Completed |
+| Live frontend deployment on Render | Completed |
+| Live backend deployment on Render | Completed |
+| Cloud database connectivity | Completed |
+| Live end-to-end functionality testing | Completed |
+| Database persistence verification | Completed |
+| Public accessibility and incognito testing | Completed |
 
 ## 19. Developer
 
